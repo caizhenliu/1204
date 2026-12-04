@@ -1,0 +1,10 @@
+.env
+.env.local
+.env.*.local
+.hallmark/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.git/
+*.log
